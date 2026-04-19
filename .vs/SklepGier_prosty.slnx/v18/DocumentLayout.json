@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|c:\\users\\lenovo\\source\\repos\\sklepgier_prosty\\logika\\serwis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|solutionrelative:logika\\serwis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|c:\\users\\lenovo\\source\\repos\\sklepgier_prosty\\okna\\oknogry.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|solutionrelative:okna\\oknogry.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|c:\\users\\lenovo\\source\\repos\\sklepgier_prosty\\okna\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|solutionrelative:okna\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|c:\\users\\lenovo\\source\\repos\\sklepgier_prosty\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|c:\\users\\lenovo\\source\\repos\\sklepgier_prosty\\okna\\oknowypozyczenia.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|solutionrelative:okna\\oknowypozyczenia.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|c:\\users\\lenovo\\source\\repos\\sklepgier_prosty\\okna\\oknowpisu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|solutionrelative:okna\\oknowpisu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|c:\\users\\lenovo\\source\\repos\\sklepgier_prosty\\okna\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|solutionrelative:okna\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|c:\\users\\lenovo\\source\\repos\\sklepgier_prosty\\okna\\oknogry.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|solutionrelative:okna\\oknogry.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|c:\\users\\lenovo\\source\\repos\\sklepgier_prosty\\okna\\oknowpisu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|solutionrelative:okna\\oknowpisu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|c:\\users\\lenovo\\source\\repos\\sklepgier_prosty\\okna\\oknowypozyczenia.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8DAAC2CF-0150-7A8D-7780-EC710E76E213}|SklepGier_prosty.csproj|solutionrelative:okna\\oknowypozyczenia.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:07:30.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Serwis.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Logika\\Serwis.cs",
+              "RelativeDocumentMoniker": "Logika\\Serwis.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Logika\\Serwis.cs",
+              "RelativeToolTip": "Logika\\Serwis.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAiwKgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T15:41:21.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Okna\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Okna\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Okna\\MainWindow.xaml",
+              "RelativeToolTip": "Okna\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T15:40:58.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Okna\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Okna\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Okna\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Okna\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAArwKsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T15:40:50.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OknoGry.xaml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Okna\\OknoGry.xaml",
+              "RelativeDocumentMoniker": "Okna\\OknoGry.xaml",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Okna\\OknoGry.xaml",
+              "RelativeToolTip": "Okna\\OknoGry.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T15:40:43.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OknoGry.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Okna\\OknoGry.xaml.cs",
+              "RelativeDocumentMoniker": "Okna\\OknoGry.xaml.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Okna\\OknoGry.xaml.cs",
+              "RelativeToolTip": "Okna\\OknoGry.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T15:40:38.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OknoWpisu.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Okna\\OknoWpisu.xaml.cs",
+              "RelativeDocumentMoniker": "Okna\\OknoWpisu.xaml.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Okna\\OknoWpisu.xaml.cs",
+              "RelativeToolTip": "Okna\\OknoWpisu.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T15:40:25.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OknoWypozyczenia.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Okna\\OknoWypozyczenia.xaml.cs",
+              "RelativeDocumentMoniker": "Okna\\OknoWypozyczenia.xaml.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Okna\\OknoWypozyczenia.xaml.cs",
+              "RelativeToolTip": "Okna\\OknoWypozyczenia.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAjwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T15:40:12.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OknoWpisu.xaml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Okna\\OknoWpisu.xaml",
+              "RelativeDocumentMoniker": "Okna\\OknoWpisu.xaml",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Okna\\OknoWpisu.xaml",
+              "RelativeToolTip": "Okna\\OknoWpisu.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T15:40:31.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OknoWypozyczenia.xaml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Okna\\OknoWypozyczenia.xaml",
+              "RelativeDocumentMoniker": "Okna\\OknoWypozyczenia.xaml",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SklepGier_prosty\\Okna\\OknoWypozyczenia.xaml",
+              "RelativeToolTip": "Okna\\OknoWypozyczenia.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T15:40:17.138Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

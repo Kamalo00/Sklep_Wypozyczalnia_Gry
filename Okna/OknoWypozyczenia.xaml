@@ -1,0 +1,64 @@
+﻿<Window x:Class="SklepGier_prosty.Okna.OknoWypozyczenia"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Wypożycz grę" Height="520" Width="480"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="28,20">
+        <StackPanel>
+
+            <TextBlock x:Name="lblNazwaGry"
+                       FontSize="18" FontWeight="Bold" Margin="0,0,0,10"/>
+
+            <Border Background="#F5F5F5" CornerRadius="6" Padding="14,10" Margin="0,0,0,20">
+                <StackPanel>
+                    <TextBlock x:Name="lblCenaGry" FontSize="13" Margin="0,0,0,4"/>
+                    <TextBlock x:Name="lblSaldo"   FontSize="13" Foreground="Green"/>
+                </StackPanel>
+            </Border>
+
+            <TextBlock Text="Wybierz liczbę dni wypożyczenia:"
+                       FontSize="13" FontWeight="Bold" Margin="0,0,0,8"/>
+
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                <Button Content="7 dni"  Tag="7"  Width="80" Height="36"
+                        Margin="0,0,8,0" Background="#E3F2FD"
+                        Click="btnSkrot_Click"/>
+                <Button Content="14 dni" Tag="14" Width="80" Height="36"
+                        Margin="0,0,8,0" Background="#E3F2FD"
+                        Click="btnSkrot_Click"/>
+                <Button Content="30 dni" Tag="30" Width="80" Height="36"
+                        Background="#E3F2FD"
+                        Click="btnSkrot_Click"/>
+            </StackPanel>
+
+            <TextBox x:Name="txtDni" Height="38" FontSize="14"
+                     Padding="8,6" Margin="0,0,0,18"
+                     TextChanged="txtDni_TextChanged"/>
+
+            <Border Background="#E8F5E9" CornerRadius="8" Padding="14,12" Margin="0,0,0,24">
+                <StackPanel>
+                    <TextBlock x:Name="lblKoszt"
+                               FontSize="15" FontWeight="Bold"
+                               Foreground="#2E7D32" Margin="0,0,0,6"/>
+                    <TextBlock x:Name="lblTermin"
+                               FontSize="12" Foreground="#555"/>
+                    <TextBlock x:Name="lblSaldoPo"
+                               FontSize="12" Margin="0,6,0,0"/>
+                </StackPanel>
+            </Border>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button Content="Anuluj" Width="100" Height="38"
+                        Margin="0,0,12,0" Click="btnAnuluj_Click"/>
+                <Button x:Name="btnPotwierdzWypozyczenie"
+                        Content="✓  Wypożycz" Width="140" Height="38"
+                        Background="#FF9800" Foreground="White"
+                        FontWeight="Bold" BorderThickness="0"
+                        IsEnabled="False"
+                        Click="btnWypozycz_Click"/>
+            </StackPanel>
+
+        </StackPanel>
+    </ScrollViewer>
+</Window>

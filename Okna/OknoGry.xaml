@@ -1,0 +1,44 @@
+﻿<Window x:Class="SklepGier_prosty.Okna.OknoGry"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Szczegóły gry" Height="540" Width="460"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="24,20">
+        <StackPanel>
+
+            <TextBlock Text="Tytuł gry:" FontSize="13" FontWeight="Bold" Margin="0,0,0,4"/>
+            <TextBox x:Name="txtTytul" Height="36" FontSize="13"
+                     Padding="8,6" Margin="0,0,0,14"/>
+
+            <TextBlock Text="Gatunek:" FontSize="13" FontWeight="Bold" Margin="0,0,0,4"/>
+            <TextBox x:Name="txtGatunek" Height="36" FontSize="13"
+                     Padding="8,6" Margin="0,0,0,14"/>
+
+            <TextBlock Text="Cena (PLN):" FontSize="13" FontWeight="Bold" Margin="0,0,0,4"/>
+            <TextBox x:Name="txtCena" Height="36" FontSize="13"
+                     Padding="8,6" Margin="0,0,0,14"/>
+
+            <TextBlock Text="Platforma:" FontSize="13" FontWeight="Bold" Margin="0,0,0,4"/>
+            <TextBox x:Name="txtPlatforma" Height="36" FontSize="13"
+                     Padding="8,6" Margin="0,0,0,14"/>
+
+            <TextBlock Text="Producent:" FontSize="13" FontWeight="Bold" Margin="0,0,0,4"/>
+            <TextBox x:Name="txtProducent" Height="36" FontSize="13"
+                     Padding="8,6" Margin="0,0,0,14"/>
+
+            <TextBlock Text="Data wydania:" FontSize="13" FontWeight="Bold" Margin="0,0,0,4"/>
+            <DatePicker x:Name="dpDataWydania" Height="36" Margin="0,0,0,28"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button Content="Anuluj" Click="btnAnuluj_Click"
+                        Width="100" Height="38" Margin="0,0,12,0"/>
+                <Button Content="✓  Zapisz" Click="btnZapisz_Click"
+                        Width="120" Height="38"
+                        Background="#2196F3" Foreground="White"
+                        FontWeight="Bold" BorderThickness="0"/>
+            </StackPanel>
+
+        </StackPanel>
+    </ScrollViewer>
+</Window>
